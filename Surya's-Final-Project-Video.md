@@ -27,6 +27,6 @@ Associated Task: [UART and I2C code Integration with socket](https://github.com/
 # Lessons Learned
 The most important topics I learned from this project were:
 
-1 **Understand driver code thoroughly**
+1 **Understand dependent code thoroughly**
 
 * Initially, my GPS application layer code depended on the lseek() function (since I used a text file to test the logic) by reading multiple bytes at once from the driver. Turns out the driver we used doesn't allow lseek() (which seems to be the case for most of the device drivers) and only returns one byte at a time. I had to change my application code accordingly to work with the driver.
