@@ -1,5 +1,5 @@
 # Overview
-This page provides an overview of Surya's contribution to the AESD Final Project
+This page provides an overview of Surya's contribution to the AESD Final Project.
 
 # Video Outline
 Video link
