@@ -5,8 +5,9 @@ This page provides an overview of Surya's contribution to the AESD Final Project
 Video link
 
 The video demonstrates:
-* part1
-* part2
+* Project Overview
+* GPS application code
+* Sensor data integration with socket
 
 # Challenges
 My most difficult challenges when implementing this project were:
