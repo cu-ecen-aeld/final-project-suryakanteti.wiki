@@ -3,7 +3,7 @@ This page provides an overview of Surya's contribution to the AESD Final Project
 
 # Video Outline
 
-https://user-images.githubusercontent.com/81984166/206369849-5dd38c8f-feea-4bd2-a5be-14873822bc44.mp4
+**Project Video Link:** https://user-images.githubusercontent.com/81984166/206369849-5dd38c8f-feea-4bd2-a5be-14873822bc44.mp4
 
 The video demonstrates:
 * Project Overview
