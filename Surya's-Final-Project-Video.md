@@ -2,11 +2,13 @@
 This page provides an overview of Surya's contribution to the AESD Final Project.
 
 # Video Outline
-Video link
+
+https://user-images.githubusercontent.com/81984166/206369849-5dd38c8f-feea-4bd2-a5be-14873822bc44.mp4
 
 The video demonstrates:
 * Project Overview
-* GPS application code
+* Buildroot setup and deploy
+* GPS application code (GPS message format, code structure and interfaces)
 * Sensor data integration with socket
 
 # Challenges
@@ -26,10 +28,19 @@ Associated Task: [UART and I2C code Integration with socket](https://github.com/
 * During the integration of GPS and accelerometer code with socket, the values displayed on the client weren't exactly as they were supposed to be. It was challenging to debug the issue with the socket communication and parsing through printf / syslog and having to build an image everytime to test it. 
 
 # Lessons Learned
-The most important topics I learned from this project were:
+My key learning from this project would be:
 
 1 **Understand dependent code thoroughly**
 
 * Initially, my GPS application layer code used the lseek() function (since I used a text file to test the logic) by reading multiple bytes at once from the driver, which made it a little complex. 
 
 * Turns out the driver we used doesn't allow lseek() (which seems to be the case for most of the device drivers) and only returns one byte at a time. I had to change my application code accordingly to work with the driver.
+
+Also, to debug in a known to be working setup to narrow down the issue.
+
+My technical learnings from this project would be:
+
+* Git
+* Buildroot
+* Application layer code and debugging (parsing etc.)
+* Socket communication and little bit of networking concepts
